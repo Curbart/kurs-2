@@ -1,0 +1,4 @@
+/home/minihabibi/Стільниця/Курс 1/build/CMakeFiles/calculator.dir
+/home/minihabibi/Стільниця/Курс 1/build/CMakeFiles/app.dir
+/home/minihabibi/Стільниця/Курс 1/build/CMakeFiles/edit_cache.dir
+/home/minihabibi/Стільниця/Курс 1/build/CMakeFiles/rebuild_cache.dir
